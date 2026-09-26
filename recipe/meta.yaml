@@ -1,5 +1,5 @@
 {% set name = "eeglabio" %}
-{% set version = "0.1.3" %}
+{% set version = "0.1.4" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/eeglabio-{{ version }}.tar.gz
-  sha256: 0dbb48ba5a5bc1ebe156acf1b1cc793575928f9a6f73457a05eef567967f9bf3
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/eeglabio-{{ version }}.tar.gz
+  sha256: 8e772570bb2a8fb13286fa2dd321e831686c097b34409c97679fb8c84b46e7a2
 
 build:
   number: 0
